@@ -13,4 +13,4 @@
   </a>
 </p>
 
-[![atinfinity's github stats](https://github-readme-stats-sigma-five.vercel.app/api?username=atinfinity&show_icons=true)](https://github.com/atinfinity/atinfinity)
+[![atinfinity's github stats](https://github-readme-stats-eight-theta.vercel.app/api?username=atinfinity&show_icons=true)](https://github.com/atinfinity/atinfinity)
