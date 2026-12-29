@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="436" viewBox="0 0 640 436" role="img" aria-label="過去1年のコントリビューション 7,738、獲得スター 766、公開リポジトリ 82、マージされたPR 1,857、作成したIssue 1,133" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="436" viewBox="0 0 640 436" role="img" aria-label="過去1年のコントリビューション 7,744、獲得スター 766、公開リポジトリ 82、マージされたPR 1,858、作成したIssue 1,133" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', sans-serif">
 <rect x="0.5" y="0.5" width="639" height="435" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="24.0" y="36.0" fill="#59636e" font-size="13" >過去1年のコントリビューション</text>
-<text x="24.0" y="84.0" fill="#1f2328" font-size="48" font-weight="600">7,738</text>
+<text x="24.0" y="84.0" fill="#1f2328" font-size="48" font-weight="600">7,744</text>
 <text x="336.0" y="30.0" fill="#59636e" font-size="12" >獲得スター</text>
 <text x="336.0" y="54.0" fill="#1f2328" font-size="22" font-weight="600">766</text>
 <text x="486.0" y="30.0" fill="#59636e" font-size="12" >公開リポジトリ</text>
 <text x="486.0" y="54.0" fill="#1f2328" font-size="22" font-weight="600">82</text>
 <text x="336.0" y="78.0" fill="#59636e" font-size="12" >マージされたPR</text>
-<text x="336.0" y="102.0" fill="#1f2328" font-size="22" font-weight="600">1,857</text>
+<text x="336.0" y="102.0" fill="#1f2328" font-size="22" font-weight="600">1,858</text>
 <text x="486.0" y="78.0" fill="#59636e" font-size="12" >作成したIssue</text>
 <text x="486.0" y="102.0" fill="#1f2328" font-size="22" font-weight="600">1,133</text>
 <text x="24.0" y="134.0" fill="#1f2328" font-size="13" font-weight="600">週ごとの件数</text>
@@ -46,8 +46,8 @@
 <path fill="#257de0" d="M361.3 288.0v-0.5q0 -3.0 3.0 -3.0h2.7q3.0 0 3.0 3.0v0.5z"/>
 <path fill="#257de0" d="M372.0 288.0v-4.5q0 -3.0 3.0 -3.0h2.7q3.0 0 3.0 3.0v4.5z"/>
 <path fill="#257de0" d="M382.6 288.0v-0.0q0 -1.5 1.5 -1.5h5.7q1.5 0 1.5 1.5v0.0z"/>
-<path fill="#257de0" d="M393.3 288.0v-5.1q0 -3.0 3.0 -3.0h2.7q3.0 0 3.0 3.0v5.1z"/>
-<path fill="#257de0" d="M403.9 288.0v-25.0q0 -3.0 3.0 -3.0h2.7q3.0 0 3.0 3.0v25.0z"/>
+<path fill="#257de0" d="M393.3 288.0v-5.3q0 -3.0 3.0 -3.0h2.7q3.0 0 3.0 3.0v5.3z"/>
+<path fill="#257de0" d="M403.9 288.0v-24.8q0 -3.0 3.0 -3.0h2.7q3.0 0 3.0 3.0v24.8z"/>
 <path fill="#257de0" d="M414.6 288.0v-20.4q0 -3.0 3.0 -3.0h2.7q3.0 0 3.0 3.0v20.4z"/>
 <path fill="#257de0" d="M425.2 288.0v-11.9q0 -3.0 3.0 -3.0h2.7q3.0 0 3.0 3.0v11.9z"/>
 <path fill="#257de0" d="M435.9 288.0v-9.3q0 -3.0 3.0 -3.0h2.7q3.0 0 3.0 3.0v9.3z"/>
@@ -56,7 +56,7 @@
 <path fill="#257de0" d="M457.2 288.0v-11.3q0 -3.0 3.0 -3.0h2.7q3.0 0 3.0 3.0v11.3z"/>
 <path fill="#257de0" d="M467.8 288.0v-21.2q0 -3.0 3.0 -3.0h2.7q3.0 0 3.0 3.0v21.2z"/>
 <path fill="#257de0" d="M478.5 288.0v-12.5q0 -3.0 3.0 -3.0h2.7q3.0 0 3.0 3.0v12.5z"/>
-<path fill="#257de0" d="M489.2 288.0v-29.8q0 -3.0 3.0 -3.0h2.7q3.0 0 3.0 3.0v29.8z"/>
+<path fill="#257de0" d="M489.2 288.0v-29.7q0 -3.0 3.0 -3.0h2.7q3.0 0 3.0 3.0v29.7z"/>
 <path fill="#257de0" d="M499.8 288.0v-5.0q0 -3.0 3.0 -3.0h2.7q3.0 0 3.0 3.0v5.0z"/>
 <path fill="#257de0" d="M510.5 288.0v-13.0q0 -3.0 3.0 -3.0h2.7q3.0 0 3.0 3.0v13.0z"/>
 <path fill="#257de0" d="M521.1 288.0v-0.0q0 -1.5 1.5 -1.5h5.7q1.5 0 1.5 1.5v0.0z"/>
@@ -66,24 +66,24 @@
 <path fill="#257de0" d="M563.7 288.0v-41.9q0 -3.0 3.0 -3.0h2.7q3.0 0 3.0 3.0v41.9z"/>
 <path fill="#257de0" d="M574.4 288.0v-121.0q0 -3.0 3.0 -3.0h2.7q3.0 0 3.0 3.0v121.0z"/>
 <path fill="#257de0" d="M585.0 288.0v-68.2q0 -3.0 3.0 -3.0h2.7q3.0 0 3.0 3.0v68.2z"/>
-<path fill="#257de0" d="M595.7 288.0v-33.9q0 -3.0 3.0 -3.0h2.7q3.0 0 3.0 3.0v33.9z"/>
+<path fill="#257de0" d="M595.7 288.0v-34.0q0 -3.0 3.0 -3.0h2.7q3.0 0 3.0 3.0v34.0z"/>
 <path fill="#257de0" d="M606.3 288.0v-30.3q0 -3.0 3.0 -3.0h2.7q3.0 0 3.0 3.0v30.3z"/>
 <text x="556.0" y="157.0" fill="#1f2328" font-size="12" text-anchor="middle" font-weight="600">最多の週 1,652件</text>
 <text x="24.0" y="342.0" fill="#1f2328" font-size="13" font-weight="600">公開リポジトリの主要言語</text>
-<rect x="24.0" y="354" width="211.6" height="28" rx="4" fill="#257de0"/>
-<text x="34.0" y="373.0" fill="#ffffff" font-size="13" font-weight="600">36%</text>
+<rect x="24.0" y="354" width="216.7" height="28" rx="4" fill="#257de0"/>
+<text x="34.0" y="373.0" fill="#ffffff" font-size="13" font-weight="600">37%</text>
 <rect x="24" y="396" width="10" height="10" rx="2" fill="#257de0"/>
 <text x="40.0" y="405.0" fill="#1f2328" font-size="12" >Python</text>
-<rect x="237.6" y="354" width="179.1" height="28" rx="4" fill="#f47230"/>
-<text x="247.6" y="373.0" fill="#ffffff" font-size="13" font-weight="600">31%</text>
+<rect x="242.7" y="354" width="176.6" height="28" rx="4" fill="#f47230"/>
+<text x="252.7" y="373.0" fill="#ffffff" font-size="13" font-weight="600">30%</text>
 <rect x="144" y="396" width="10" height="10" rx="2" fill="#f47230"/>
 <text x="160.0" y="405.0" fill="#1f2328" font-size="12" >C++</text>
-<rect x="418.7" y="354" width="113.9" height="28" rx="4" fill="#00b894"/>
-<text x="428.7" y="373.0" fill="#ffffff" font-size="13" font-weight="600">19%</text>
+<rect x="421.3" y="354" width="112.4" height="28" rx="4" fill="#00b894"/>
+<text x="431.3" y="373.0" fill="#ffffff" font-size="13" font-weight="600">19%</text>
 <rect x="264" y="396" width="10" height="10" rx="2" fill="#00b894"/>
 <text x="280.0" y="405.0" fill="#1f2328" font-size="12" >Dockerfile</text>
-<rect x="534.6" y="354" width="81.4" height="28" rx="4" fill="#767676"/>
-<text x="544.6" y="373.0" fill="#ffffff" font-size="13" font-weight="600">14%</text>
+<rect x="535.7" y="354" width="80.3" height="28" rx="4" fill="#767676"/>
+<text x="545.7" y="373.0" fill="#ffffff" font-size="13" font-weight="600">14%</text>
 <rect x="384" y="396" width="10" height="10" rx="2" fill="#767676"/>
 <text x="400.0" y="405.0" fill="#1f2328" font-size="12" >その他</text>
 </svg>
