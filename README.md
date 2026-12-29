@@ -49,4 +49,7 @@ ROS 2、OpenCV、NVIDIA Jetson / CUDAを中心に、ロボティクスとコン�
 
 ## GitHubの統計
 
-[![atinfinity's github stats](https://github-readme-stats-eight-theta.vercel.app/api?username=atinfinity&show_icons=true)](https://github.com/atinfinity/atinfinity)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/stats-dark.svg" />
+  <img src="img/stats-light.svg" width="400" alt="GitHubでの活動の統計" />
+</picture>
