@@ -54,22 +54,34 @@ ROS 2、OpenCV、NVIDIA Jetson / CUDAを中心に、ロボティクスとコン�
       点群からROS 2の占有格子地図を書き出すGUIツール
     </td>
     <td width="33%" valign="top">
+      <a href="https://github.com/CyberAgentAILab/nav2-keepout-zone-map-creator"><img src="img/works/nav2-keepout-zone-map-creator.webp" width="100%" alt="nav2-keepout-zone-map-creatorの画面" /></a><br />
+      <a href="https://github.com/CyberAgentAILab/nav2-keepout-zone-map-creator"><b>nav2-keepout-zone-map-creator</b></a><br />
+      占有格子地図と3D点群から、Nav2の侵入禁止領域の地図を作るGUIツール（CyberAgent AI Lab）
+    </td>
+    <td width="33%" valign="top">
       <a href="https://github.com/atinfinity/agentic-sim-world-gen"><img src="img/works/agentic-sim-world-gen.webp" width="100%" alt="agentic-sim-world-genの画面" /></a><br />
       <a href="https://github.com/atinfinity/agentic-sim-world-gen"><b>agentic-sim-world-gen</b></a><br />
       テキスト、間取り図、写真からIsaac Simのワールドを生成するエージェント
     </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
       <a href="https://github.com/atinfinity/kachaka_isaac_sim"><img src="img/works/kachaka_isaac_sim.webp" width="100%" alt="kachaka_isaac_simの画面" /></a><br />
       <a href="https://github.com/atinfinity/kachaka_isaac_sim"><b>kachaka_isaac_sim</b></a><br />
       家庭用ロボット「カチャカ」のIsaac Simシミュレータ（非公式）
     </td>
-  </tr>
-  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/CyberAgentAILab/pointcloud2gazebo"><img src="img/works/pointcloud2gazebo.webp" width="100%" alt="pointcloud2gazeboの画面" /></a><br />
+      <a href="https://github.com/CyberAgentAILab/pointcloud2gazebo"><b>pointcloud2gazebo</b></a><br />
+      3D点群からGazeboのワールドを生成するツール（CyberAgent AI Lab）
+    </td>
     <td width="33%" valign="top">
       <a href="https://github.com/atinfinity/cc-calendar"><img src="img/works/cc-calendar.webp" width="100%" alt="cc-calendarの画面" /></a><br />
       <a href="https://github.com/atinfinity/cc-calendar"><b>cc-calendar</b></a><br />
       Claude Codeのセッションを週間カレンダーで表示するローカルツール
     </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
       <a href="https://github.com/atinfinity/l4t-ros2-docker"><img src="img/works/l4t-ros2-docker.webp" width="100%" alt="l4t-ros2-dockerの画面" /></a><br />
       <a href="https://github.com/atinfinity/l4t-ros2-docker"><b>l4t-ros2-docker</b></a><br />
