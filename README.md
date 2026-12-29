@@ -29,23 +29,59 @@ ROS 2、OpenCV、NVIDIA Jetson / CUDAを中心に、ロボティクスとコン�
 
 ## 主な公開ソフトウェア
 
-### ROS 2・ロボティクス
-
-- [glim_localization](https://github.com/atinfinity/glim_localization): GLIMをライブラリとして使う、3D地図上でのLiDAR-IMU自己位置推定
-- [fastdds_transport_viz](https://github.com/atinfinity/fastdds_transport_viz): ROS 2の各トピックが使うFast DDSのトランスポートと、その理由を表示
-- [hierarchical_map_server](https://github.com/atinfinity/hierarchical_map_server): Nav2で広域を走行するための、多重解像度のタイル地図サーバー
-- [pointcloud-map-gui](https://github.com/atinfinity/pointcloud-map-gui): 点群からROS 2の占有格子地図を書き出すGUIツール
-
-### シミュレーション・AIエージェント
-
-- [agentic-sim-world-gen](https://github.com/atinfinity/agentic-sim-world-gen): テキスト、間取り図、写真からIsaac Simのワールドを生成するエージェント
-- [kachaka_isaac_sim](https://github.com/atinfinity/kachaka_isaac_sim): 家庭用ロボット「カチャカ」のIsaac Simシミュレータ（非公式）
-- [cc-calendar](https://github.com/atinfinity/cc-calendar): Claude Codeのセッションを週間カレンダーで表示するローカルツール
-
-### Docker環境
-
-- [l4t-ros2-docker](https://github.com/atinfinity/l4t-ros2-docker): Jetson向けのROS 2環境
-- [nvidia-egl-desktop-ros2](https://github.com/atinfinity/nvidia-egl-desktop-ros2): NVIDIA GPU対応のKDE PlasmaデスクトップでROS 2を使う環境
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/atinfinity/glim_localization"><img src="img/works/glim_localization.webp" width="100%" alt="glim_localizationの画面" /></a><br />
+      <a href="https://github.com/atinfinity/glim_localization"><b>glim_localization</b></a><br />
+      GLIMをライブラリとして使う、3D地図上でのLiDAR-IMU自己位置推定
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/atinfinity/fastdds_transport_viz"><img src="img/works/fastdds_transport_viz.webp" width="100%" alt="fastdds_transport_vizの画面" /></a><br />
+      <a href="https://github.com/atinfinity/fastdds_transport_viz"><b>fastdds_transport_viz</b></a><br />
+      ROS 2の各トピックが使うFast DDSのトランスポートと、その理由を表示
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/atinfinity/hierarchical_map_server"><img src="img/works/hierarchical_map_server.webp" width="100%" alt="hierarchical_map_serverの画面" /></a><br />
+      <a href="https://github.com/atinfinity/hierarchical_map_server"><b>hierarchical_map_server</b></a><br />
+      Nav2で広域を走行するための、多重解像度のタイル地図サーバー
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/atinfinity/pointcloud-map-gui"><img src="img/works/pointcloud-map-gui.webp" width="100%" alt="pointcloud-map-guiの画面" /></a><br />
+      <a href="https://github.com/atinfinity/pointcloud-map-gui"><b>pointcloud-map-gui</b></a><br />
+      点群からROS 2の占有格子地図を書き出すGUIツール
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/atinfinity/agentic-sim-world-gen"><img src="img/works/agentic-sim-world-gen.webp" width="100%" alt="agentic-sim-world-genの画面" /></a><br />
+      <a href="https://github.com/atinfinity/agentic-sim-world-gen"><b>agentic-sim-world-gen</b></a><br />
+      テキスト、間取り図、写真からIsaac Simのワールドを生成するエージェント
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/atinfinity/kachaka_isaac_sim"><img src="img/works/kachaka_isaac_sim.webp" width="100%" alt="kachaka_isaac_simの画面" /></a><br />
+      <a href="https://github.com/atinfinity/kachaka_isaac_sim"><b>kachaka_isaac_sim</b></a><br />
+      家庭用ロボット「カチャカ」のIsaac Simシミュレータ（非公式）
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/atinfinity/cc-calendar"><img src="img/works/cc-calendar.webp" width="100%" alt="cc-calendarの画面" /></a><br />
+      <a href="https://github.com/atinfinity/cc-calendar"><b>cc-calendar</b></a><br />
+      Claude Codeのセッションを週間カレンダーで表示するローカルツール
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/atinfinity/l4t-ros2-docker"><img src="img/works/l4t-ros2-docker.webp" width="100%" alt="l4t-ros2-dockerの画面" /></a><br />
+      <a href="https://github.com/atinfinity/l4t-ros2-docker"><b>l4t-ros2-docker</b></a><br />
+      Jetson向けのROS 2環境
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/atinfinity/nvidia-egl-desktop-ros2"><img src="img/works/nvidia-egl-desktop-ros2.webp" width="100%" alt="nvidia-egl-desktop-ros2の画面" /></a><br />
+      <a href="https://github.com/atinfinity/nvidia-egl-desktop-ros2"><b>nvidia-egl-desktop-ros2</b></a><br />
+      NVIDIA GPU対応のKDE PlasmaデスクトップでROS 2を使う環境
+    </td>
+  </tr>
+</table>
 
 ## GitHubの統計
 
